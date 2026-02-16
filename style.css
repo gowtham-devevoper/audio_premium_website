@@ -1,0 +1,187 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+.header {
+  background-color: #000;
+  color: white;
+  padding: 15px 30px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+}
+
+nav li {
+  display: inline-block;
+  margin-left: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #00adb5;
+}
+
+/* SEARCH */
+.serachbar {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.serachbar input {
+  width: 60%;
+  padding: 12px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+}
+
+/* PRODUCTS */
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 20px 0;
+}
+
+.box {
+  width: 260px;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  background-color: #fff;
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.box img {
+  border-radius: 10px;
+}
+
+.box p {
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+/* PRICE */
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #e63946;
+}
+
+/* ABOUT */
+.about-us {
+  background-color: #f5f5f5;
+  padding: 40px 60px;
+  margin-top: 40px;
+}
+
+.about-head {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.about-us p {
+  line-height: 1.6;
+}
+
+/* CONTACT */
+.contact {
+  background-color: #000;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* TABLET SCREENS (max-width: 992px) */
+@media (max-width: 992px) {
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .serachbar input {
+    width: 80%;
+  }
+
+  .products {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .box {
+    width: 45%;
+  }
+}
+
+/* MOBILE SCREENS (max-width: 600px) */
+@media (max-width: 600px) {
+
+  /* HEADER */
+  nav h1 {
+    font-size: 22px;
+  }
+
+  nav ul {
+    padding-top: 10px;
+  }
+
+  nav li {
+    display: block;
+    margin: 8px 0;
+    text-align: center;
+  }
+
+  /* SEARCH */
+  .serachbar input {
+    width: 90%;
+  }
+
+  /* PRODUCTS */
+  .products {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box {
+    width: 90%;
+  }
+
+  .box img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* ABOUT */
+  .about-us {
+    padding: 25px 20px;
+  }
+
+  /* CONTACT */
+  .contact {
+    padding: 20px;
+  }
+}
